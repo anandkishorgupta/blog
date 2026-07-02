@@ -1,6 +1,6 @@
 # 📝 BlogApp — Frontend Developer Test
 
-A responsive blog platform with authentication and full post CRUD, built to the test spec.
+A responsive blog platform with authentication and full post CRUD.
 
 ## Tech Stack
 
@@ -27,28 +27,23 @@ Open http://localhost:3000.
 JSONPlaceholder has no real auth, so login is mocked against its `/users` list.
 Use username **`Bret`** (any password). Registration accepts any valid input.
 
-## Features
+## 📸 Screenshots
 
-### 1. Authentication
-- Login & register pages with form validation.
-- JWT minted on success and stored in `localStorage`; rehydrated on reload.
-- `useAuth` hook → `login`, `register`, `logout`, `isAuthenticated`, `user`, and redirect handling.
+| Home | Dashboard |
+|------|-----------|
+| ![](./docs/home.png) | ![](./docs/dashboard.png) |
 
-### 2. Blog Post Management
-- Dashboard lists posts with loader & error states.
-- Create, edit, delete posts.
-- `usePosts` hook → fetch + `create` / `update` / `remove`.
+| Login | Register |
+|------|----------|
+| ![](./docs/login.png) | ![](./docs/register.png) |
 
-### 3. Protected Routes
-- `PrivateRoute` guard wraps `/dashboard` and `/posts/*`.
-- Unauthorized users are redirected to `/login`.
+| Create Post | Filter |
+|------------|--------|
+| ![](./docs/createPost.png) | ![](./docs/filter.png) |
 
-### Bonus implemented
-- ✅ Form validation (custom).
-- ✅ Rich-text editor for post content (bold/italic/underline/lists/quote), XSS-sanitized on render.
-- ✅ Infinite scroll on the dashboard (IntersectionObserver).
-- ✅ Search **and** filter by category.
-- ✅ Persisted light/dark theme.
+| Dark Theme |
+|------------|
+| ![](./docs/darktheme.png) |
 
 ## Project Structure
 
